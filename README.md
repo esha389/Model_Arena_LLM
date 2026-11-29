@@ -5,9 +5,9 @@ A Streamlit app that helps you answer one question: **which LLM should I use for
 
 Ask the same question to 2 or 3 models (Google Gemini and Groq), vote on the best answer in a **blind test**, and see tokens, cost and speed for every run. Every call is traced in **LangSmith**, and your votes are saved there as human feedback.
 
-> Screenshot: add `docs/arena.png` here
->
-> `![Model Arena](docs/arena.png)`
+## 🎥 Application Demo
+
+[Watch LLM Arena Demo](Model_Arena.mp4)
 
 ---
 
